@@ -10,6 +10,7 @@ from windows_mcp.tools import (
     input,
     multi,
     notification,
+    nowdoing,
     nowplaying,
     process,
     registry,
@@ -34,6 +35,7 @@ _MODULES = [
     registry,
     nowplaying,
     desknote,
+    nowdoing,
 ]
 
 
