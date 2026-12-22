@@ -4,11 +4,13 @@ from windows_mcp.tools import (
     app,
     clipboard,
     control_status,
+    desknote,
     display,
     filesystem,
     input,
     multi,
     notification,
+    nowplaying,
     process,
     registry,
     scrape,
@@ -30,6 +32,8 @@ _MODULES = [
     process,
     notification,
     registry,
+    nowplaying,
+    desknote,
 ]
 
 
