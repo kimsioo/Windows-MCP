@@ -17,6 +17,8 @@ OTHER = frozenset(
         "Wait",
         "WaitFor",
         "DisplayInventory",
+        "NowPlaying",
+        "DeskNote",
     }
 )
 MODES = {
