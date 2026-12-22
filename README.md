@@ -26,6 +26,24 @@
 
 </div>
 
+---
+
+## 这个 fork 改了什么（kimsioo）
+
+fork 自 [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)，MIT 协议不变。在原仓库基础上加了三样东西：
+
+- `NowPlaying`：读电脑上正在放什么（媒体会话）；读不到时退回读酷狗窗口标题。
+- `DeskNote`：在屏幕上留一句话，几秒后自动消失，不抢焦点。
+- `NowDoing`：读当前前台窗口是什么，只读，不抢桌面控制。
+
+还有两处改动：`mouse_takeover_units` 从 500 降到 30，鼠标动一下就能把桌面拿回来；三个新工具都登记在 `control_policy.py` 的 OTHER 类里，不抢桌面控制。
+
+## 免责声明
+
+- 本项目是 [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) 的 fork，版权归原作者所有，沿用 MIT 协议。
+- 上面这些改动仅用于自用和学习，按原样提供，不保证能用。Windows-MCP 对系统有完整访问权限，能执行不可逆的操作，用之前先看 [SECURITY.md](SECURITY.md)，后果自负。
+- 本 fork 与 CursorTouch 无关。
+
 **Windows-MCP** is a lightweight, open-source project that enables seamless integration between AI agents and the Windows operating system. Acting as an MCP server bridges the gap between LLMs and the Windows operating system, allowing agents to perform tasks such as **file navigation, application control, UI interaction, QA testing,** and more.
 
 mcp-name: io.github.CursorTouch/Windows-MCP
