@@ -58,7 +58,7 @@ class ControlBlocked(RuntimeError):
 
 
 class ControlCoordinator:
-    def __init__(self, mouse_takeover_units: int = 500, mouse_takeover_pixels: int = 500):
+    def __init__(self, mouse_takeover_units: int = 30, mouse_takeover_pixels: int = 30):
         self.mouse_takeover_units = mouse_takeover_units
         self.mouse_takeover_pixels = mouse_takeover_pixels  # Legacy config; no pixel fallback.
         # Set once by the server lifespan before any tools or hooks start.
